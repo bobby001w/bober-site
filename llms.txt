@@ -3,33 +3,33 @@
 > Ремонт пральних машин у Києві та Київській області з виїздом майстра додому. Діагностика 800 грн (зараховується в ремонт), ціна до початку робіт, гарантія 12 міс. Пн–Сб 08:00–21:00, неділя — вихідний.
 
 ## Основні сторінки
-- [Терміновий ремонт](https://example.com/terminovyi-remont/): Потекла вода, не відкривається люк, замкнуло — приїжджаємо у день звернення.
-- [Ремонт вдома](https://example.com/remont-na-domu/): Діагностика й ремонт на місці без перевезення важкої машини.
-- [Вбудовані машини](https://example.com/remont-vbudovanykh-mashyn/): Знаємо, як безпечно дістатися до машини під стільницею чи у шафі.
-- [Лівий берег](https://example.com/kyiv/livyi-bereh/): Дарницький, Деснянський і Дніпровський райони: Позняки, Троєщина, Русанівка.
-- [Правий берег](https://example.com/kyiv/pravyi-bereh/): Печерськ, Поділ, Оболонь, Голосіїв, Солом'янка, Святошино.
-- [Коди помилок](https://example.com/pomylky/): Знайдіть код на дисплеї LG, Samsung, Bosch чи Indesit — і що перевірити.
-- [Ціни](https://example.com/ceny/): орієнтовний прайс
-- [Послуги](https://example.com/poslugy/): усі види ремонту
-- [Контакти](https://example.com/kontakty/): телефон, Telegram, заявка
+- [Терміновий ремонт](https://bober.com.ua/terminovyi-remont/): Потекла вода, не відкривається люк, замкнуло — приїжджаємо у день звернення.
+- [Ремонт вдома](https://bober.com.ua/remont-na-domu/): Діагностика й ремонт на місці без перевезення важкої машини.
+- [Вбудовані машини](https://bober.com.ua/remont-vbudovanykh-mashyn/): Знаємо, як безпечно дістатися до машини під стільницею чи у шафі.
+- [Лівий берег](https://bober.com.ua/kyiv/livyi-bereh/): Дарницький, Деснянський і Дніпровський райони: Позняки, Троєщина, Русанівка.
+- [Правий берег](https://bober.com.ua/kyiv/pravyi-bereh/): Печерськ, Поділ, Оболонь, Голосіїв, Солом'янка, Святошино.
+- [Коди помилок](https://bober.com.ua/pomylky/): Знайдіть код на дисплеї LG, Samsung, Bosch чи Indesit — і що перевірити.
+- [Ціни](https://bober.com.ua/ceny/): орієнтовний прайс
+- [Послуги](https://bober.com.ua/poslugy/): усі види ремонту
+- [Контакти](https://bober.com.ua/kontakty/): телефон, Telegram, заявка
 
 ## Послуги
-- [Заміна підшипників](https://example.com/poslugy/zamina-pidshypnykiv/): Гуркіт при віджимі, люфт барабана, течія зі сторони шківа.
-- [Ремонт модуля керування](https://example.com/poslugy/remont-modulia-keruvannia/): Не реагує на кнопки, помилки на дисплеї, самовільні зупинки програм.
-- [Не зливає воду](https://example.com/poslugy/ne-zlyvaie-vodu/): Вода стоїть у барабані, не вмикається віджим, помилка зливу.
-- [Не набирає воду](https://example.com/poslugy/ne-nabyraie-vodu/): Тиша після старту, повільне набирання, помилка заливу.
-- [Не віджимає білизну](https://example.com/poslugy/ne-vidzhymaie/): Мокра білизна після прання, зупинка на віджимі, дисбаланс.
-- [Тече пральна машина](https://example.com/poslugy/tece-pralna-mashyna/): Калюжа під машиною, мокрий люк, патьоки зі шланга.
-- [Не гріє воду (заміна ТЕНа)](https://example.com/poslugy/ne-hriie-vodu-ten/): Вода холодна, програми не проходять, відчувається запах накипу.
-- [Не вмикається](https://example.com/poslugy/ne-vmykaietsia/): Немає реакції на кнопку, не світиться дисплей, вибиває автомат.
-- [Шум і вібрація](https://example.com/poslugy/shum-vibratsiia-amortyzatory/): Стукіт, гуркіт, стрибки машини під час віджиму.
-- [Не відкривається люк](https://example.com/poslugy/ne-vidkryvaietsia-liuk/): Люк заблоковано після прання, замок не спрацьовує.
-- [Ремонт двигуна](https://example.com/poslugy/remont-dvyhuna/): Не набирає оберти, іскрить, пахне гаром, перегріває.
-- [Зупиняється посеред прання](https://example.com/poslugy/ne-zavershuie-pranniia/): Зависає на програмі, не доходить до віджиму, вимикається посеред циклу.
-- [Постійно набирає воду](https://example.com/poslugy/postiino-nabyraie-vodu/): Вода тече й тече, не вимикається клапан, вода зливається одразу.
-- [Горять усі кнопки](https://example.com/poslugy/horyat-usi-knopky/): Мигають усі індикатори, машина не реагує, не запускається програма.
-- [Підключення машини](https://example.com/poslugy/pidkliuchennia-pralnoi-mashyny/): Установка, підключення води, зливу й електрики, пробний запуск.
-- [Чистка та профілактика](https://example.com/poslugy/chystka-ta-profilaktyka/): Запах із барабана, накип, засмічені лотки та фільтри.
+- [Заміна підшипників](https://bober.com.ua/poslugy/zamina-pidshypnykiv/): Гуркіт при віджимі, люфт барабана, течія зі сторони шківа.
+- [Ремонт модуля керування](https://bober.com.ua/poslugy/remont-modulia-keruvannia/): Не реагує на кнопки, помилки на дисплеї, самовільні зупинки програм.
+- [Не зливає воду](https://bober.com.ua/poslugy/ne-zlyvaie-vodu/): Вода стоїть у барабані, не вмикається віджим, помилка зливу.
+- [Не набирає воду](https://bober.com.ua/poslugy/ne-nabyraie-vodu/): Тиша після старту, повільне набирання, помилка заливу.
+- [Не віджимає білизну](https://bober.com.ua/poslugy/ne-vidzhymaie/): Мокра білизна після прання, зупинка на віджимі, дисбаланс.
+- [Тече пральна машина](https://bober.com.ua/poslugy/tece-pralna-mashyna/): Калюжа під машиною, мокрий люк, патьоки зі шланга.
+- [Не гріє воду (заміна ТЕНа)](https://bober.com.ua/poslugy/ne-hriie-vodu-ten/): Вода холодна, програми не проходять, відчувається запах накипу.
+- [Не вмикається](https://bober.com.ua/poslugy/ne-vmykaietsia/): Немає реакції на кнопку, не світиться дисплей, вибиває автомат.
+- [Шум і вібрація](https://bober.com.ua/poslugy/shum-vibratsiia-amortyzatory/): Стукіт, гуркіт, стрибки машини під час віджиму.
+- [Не відкривається люк](https://bober.com.ua/poslugy/ne-vidkryvaietsia-liuk/): Люк заблоковано після прання, замок не спрацьовує.
+- [Ремонт двигуна](https://bober.com.ua/poslugy/remont-dvyhuna/): Не набирає оберти, іскрить, пахне гаром, перегріває.
+- [Зупиняється посеред прання](https://bober.com.ua/poslugy/ne-zavershuie-pranniia/): Зависає на програмі, не доходить до віджиму, вимикається посеред циклу.
+- [Постійно набирає воду](https://bober.com.ua/poslugy/postiino-nabyraie-vodu/): Вода тече й тече, не вимикається клапан, вода зливається одразу.
+- [Горять усі кнопки](https://bober.com.ua/poslugy/horyat-usi-knopky/): Мигають усі індикатори, машина не реагує, не запускається програма.
+- [Підключення машини](https://bober.com.ua/poslugy/pidkliuchennia-pralnoi-mashyny/): Установка, підключення води, зливу й електрики, пробний запуск.
+- [Чистка та профілактика](https://bober.com.ua/poslugy/chystka-ta-profilaktyka/): Запах із барабана, накип, засмічені лотки та фільтри.
 
 ## Русская версия
-- [Русская версия сайта](https://example.com/ru/): ремонт стиральных машин в Киеве и Киевской области
+- [Русская версия сайта](https://bober.com.ua/ru/): ремонт стиральных машин в Киеве и Киевской области
