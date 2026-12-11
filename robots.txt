@@ -1,6 +1,14 @@
 User-agent: *
 Allow: /
-Disallow: /pryvatnist/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
@@ -12,6 +20,9 @@ User-agent: GPTBot
 Allow: /
 
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended
